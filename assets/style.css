@@ -508,3 +508,34 @@ html, body {
   padding: 2px 8px; border-radius: 999px;
 }
 .wh-ago { font-size: 11px; color: #b91c1c; text-align: right; margin-top: 4px; opacity: 0.85; }
+
+/* ===== 2026-12-08 改版：电商重点板块 + 关键新闻特别标注 ===== */
+/* 电商动态板块标题：蓝色重点样式，与其它板块明显区分 */
+.cat-title.cat-ecom {
+  border-left-color: #005bff;
+  color: #0043a4;
+  background: rgba(0, 91, 255, 0.07);
+  padding: 5px 8px;
+  border-radius: 8px;
+}
+/* 电商板块内条目：左侧蓝色重点条 */
+.item.item-ecom { border-left: 3px solid #005bff; }
+/* 关键新闻条目：红色描边 + 左侧红色重点条 + 轻投影，置顶显示 */
+.item.item-keynews {
+  border: 1.5px solid #fca5a5;
+  border-left: 4px solid #dc2626;
+  box-shadow: 0 1px 5px rgba(220, 38, 38, 0.12);
+}
+/* 关键新闻徽标（标题行内） */
+.key-badge {
+  flex-shrink: 0;
+  margin-top: 1px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
