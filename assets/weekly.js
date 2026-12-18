@@ -32,6 +32,10 @@
     html += '<div class="wk-sec-title"><span class="wk-sec-icon">' + esc(sec.icon || '') + '</span>' +
       esc(sec.name || '') + '<span class="wk-sec-count">' + use.length + ' 条' +
       (items.length > lim ? '（另有 ' + (items.length - lim) + ' 条未显示）' : '') + '</span></div>';
+    if (!items.length) {
+      html += '<div class="wk-empty" style="padding:10px 14px 14px;color:#767676;font-size:13px;line-height:1.65;">' +
+        esc(sec.emptyNote || '本周无新增重大动态。') + '</div>';
+    }
     for (var i = 0; i < use.length; i++) {
       var it = use[i];
       wkSeq++;
